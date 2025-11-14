@@ -1,0 +1,107 @@
+h1 {
+  font-family: "Ephesis", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 90px;
+  text-align: center;
+}
+
+body{
+    background-image: url('photos/lilac-blossoms.webp');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+
+}
+
+header, footer {
+    background-color: rgb(124, 75, 140);
+    color:lavenderblush
+}
+
+a {
+  text-decoration: none;
+color: lavenderblush;
+font-size: 20px;
+}
+
+a:hover {
+color:lavender;
+cursor: url("photos/lilacIcon.png"), auto;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+
+main{
+color: lavenderblush;
+}
+
+.bar{
+text-align: center;
+padding:10px
+}
+
+.submit{
+color:black;
+transition: font-size 0.5s ease, color .5s ease, background-color .5s ease;
+}
+
+.submit:hover{
+background-color: rgb(80, 45, 92);
+color: lavenderblush;
+  font-size: 20px;
+  cursor: url("photos/lilacIcon.png"), auto;
+}
+main {
+  font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+h3 {
+  font-family: "Charmonman", cursive;
+  font-weight: 700;
+  font-style: normal;
+  font-size: 30px;
+}
+
+.welcome {
+  text-align: center;
+  background-color: gray;
+
+}
+
+.dry {
+  transition: color 0.2s ease;
+  
+}
+.dry:hover {
+  color:lavender;
+}
+
+.loads {
+  transition: color 0.2s ease
+}
+.loads:hover {
+  color:lavender;
+}
+.price {
+  transition: color 0.2s ease
+}
+.price:hover {
+  color:lavender;
+}
+
+h4 {
+  font-style: italic;
+  transition: font-size 0.4s ease
+}
+
+h4:hover {
+font-size: 30px;
+}
+
